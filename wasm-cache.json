@@ -1,0 +1,148 @@
+[
+ {
+  "url": "Engine/Config/StagedBuild_StreamFleet.ini",
+  "size": 3,
+  "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471",
+  "br": 0
+ },
+ {
+  "url": "Engine/Content/Renderer/TessellationTable.bin",
+  "size": 259568,
+  "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72",
+  "br": 0
+ },
+ {
+  "url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin",
+  "size": 823759,
+  "sha1": "e86e3961e6092765b8c1329b6c9789ca4fd96705",
+  "br": 0,
+  "tier": "deferred"
+ },
+ {
+  "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.js",
+  "size": 283909,
+  "sha1": "2ca29e5739bf2f55aabf32b0e406f81e52e6c24f",
+  "br": 0
+ },
+ {
+  "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm",
+  "size": 139581957,
+  "sha1": "a573c8c1d2c33d72070b55e0370350634d47bdd0",
+  "br": 0,
+  "code": "f35e4268f37835d8ea2eb518f66e2c1625100995",
+  "parts": [
+   {
+    "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part0",
+    "size": 47185920,
+    "sha1": "27178b772266d17169eb44c48137479df3e5e116"
+   },
+   {
+    "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part1",
+    "size": 47185920,
+    "sha1": "39045e7e05fae95980340d5c08ace21d7dfe20a1"
+   },
+   {
+    "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part2",
+    "size": 45210117,
+    "sha1": "d5ece655b6f0ce26a540d9926706d53f274c919f"
+   }
+  ]
+ },
+ {
+  "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.pak",
+  "size": 47764646,
+  "sha1": "0cceed9e057726fce5cf76a576655a289431b8eb",
+  "br": 0,
+  "parts": [
+   {
+    "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.pak.part0",
+    "size": 47185920,
+    "sha1": "6133be4a15c52026fbbcf1b8b74dddda75149b3f"
+   },
+   {
+    "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.pak.part1",
+    "size": 578726,
+    "sha1": "badddaa5d674ccfe7ea7a4c10f05fa39acbd5e4f"
+   }
+  ]
+ },
+ {
+  "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas",
+  "size": 201976304,
+  "sha1": "1989fa20eaa9f0b6bdfe1fb79b5429efd8890782",
+  "br": 0,
+  "parts": [
+   {
+    "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part0",
+    "size": 47185920,
+    "sha1": "72c5f3f4f5b2a9271d530d534aee1b6e4e80342a"
+   },
+   {
+    "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part1",
+    "size": 47185920,
+    "sha1": "8229dae948f0bc7cf57820b44db52e8e142dca14"
+   },
+   {
+    "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part2",
+    "size": 47185920,
+    "sha1": "922e921998d423f96ba5a4211f3e32178383f9e3"
+   },
+   {
+    "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part3",
+    "size": 47185920,
+    "sha1": "bdb3f69d6fc096edbda064e3b178f4b86c0d1392"
+   },
+   {
+    "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part4",
+    "size": 13232624,
+    "sha1": "59a1c2133ef4f9af2c9a8b1a6fc984753cb945d6"
+   }
+  ]
+ },
+ {
+  "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.utoc",
+  "size": 154336,
+  "sha1": "7a47929646c1b33d13b6149371049a282e216942",
+  "br": 0
+ },
+ {
+  "url": "StreamFleet/Content/Paks/global.ucas",
+  "size": 16,
+  "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff",
+  "br": 0
+ },
+ {
+  "url": "StreamFleet/Content/Paks/global.utoc",
+  "size": 206,
+  "sha1": "feefe947075479c18ecefc4229e5e36a5e043313",
+  "br": 0
+ },
+ {
+  "url": "StreamFleet/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
+  "size": 5539248,
+  "sha1": "73426a51557be819b5223aee4d84342175efb7d5",
+  "br": 0,
+  "tier": "deferred"
+ },
+ {
+  "url": "StreamFleet/Content/ShaderArchive-StreamFleet-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
+  "size": 1765729,
+  "sha1": "da009566eff233c69baeaeaa8841d1d933bf904d",
+  "br": 0,
+  "tier": "deferred"
+ },
+ {
+  "url": "StreamFleet/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
+  "size": 22628,
+  "sha1": "8347d4e9b4125ccac44b39b23b3b6a698e79d8c9",
+  "br": 0,
+  "tier": "deferred"
+ },
+ {
+  "url": "StreamFleet/Content/ShaderTypeInfo-StreamFleet-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
+  "size": 7456,
+  "sha1": "424ef9406d891b2e495c154334011e6b863e1782",
+  "br": 0,
+  "tier": "deferred"
+ }
+]

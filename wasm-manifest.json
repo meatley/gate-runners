@@ -1,0 +1,14 @@
+[
+  {"path": "/Engine/Config/StagedBuild_StreamFleet.ini", "url": "Engine/Config/StagedBuild_StreamFleet.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
+  {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"},
+  {"path": "/Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 823759, "sha1": "e86e3961e6092765b8c1329b6c9789ca4fd96705", "tier": "deferred"},
+  {"path": "/StreamFleet/Content/Paks/StreamFleet-Wasm.pak", "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.pak", "size": 47764646, "sha1": "0cceed9e057726fce5cf76a576655a289431b8eb"},
+  {"path": "/StreamFleet/Content/Paks/StreamFleet-Wasm.ucas", "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas", "size": 201976304, "sha1": "1989fa20eaa9f0b6bdfe1fb79b5429efd8890782"},
+  {"path": "/StreamFleet/Content/Paks/StreamFleet-Wasm.utoc", "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.utoc", "size": 154336, "sha1": "7a47929646c1b33d13b6149371049a282e216942"},
+  {"path": "/StreamFleet/Content/Paks/global.ucas", "url": "StreamFleet/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
+  {"path": "/StreamFleet/Content/Paks/global.utoc", "url": "StreamFleet/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"},
+  {"path": "/StreamFleet/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "StreamFleet/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 5539248, "sha1": "73426a51557be819b5223aee4d84342175efb7d5", "tier": "deferred"},
+  {"path": "/StreamFleet/Content/ShaderArchive-StreamFleet-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "StreamFleet/Content/ShaderArchive-StreamFleet-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 1765729, "sha1": "da009566eff233c69baeaeaa8841d1d933bf904d", "tier": "deferred"},
+  {"path": "/StreamFleet/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "StreamFleet/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 22628, "sha1": "8347d4e9b4125ccac44b39b23b3b6a698e79d8c9", "tier": "deferred"},
+  {"path": "/StreamFleet/Content/ShaderTypeInfo-StreamFleet-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "StreamFleet/Content/ShaderTypeInfo-StreamFleet-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 7456, "sha1": "424ef9406d891b2e495c154334011e6b863e1782", "tier": "deferred"}
+]
