@@ -21,88 +21,88 @@
  {
   "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.js",
   "size": 283909,
-  "sha1": "beebcad77274660ce9e8d46f0fa2c986c95db1ad",
+  "sha1": "44f6ff067b44e9f494df8846f564e039d4272859",
   "br": 0
  },
  {
   "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm",
-  "size": 140029150,
-  "sha1": "f7eb216f86b62fcc4927da9ce47fb77979997ea6",
+  "size": 140031677,
+  "sha1": "7ba74ebb56e877b6293a94cdb5d6fb915d45c5ff",
   "br": 0,
-  "code": "3481211b4a83b1ecb23a00e71ded882df40140f9",
+  "code": "63a7f347f7bcd72774457ae9e716428e000b33e5",
   "parts": [
    {
     "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part0",
     "size": 47185920,
-    "sha1": "905702e0688485b5c7c9331d7b0b47beee7ba58f"
+    "sha1": "d5bca7c03979a00210cecacd8bc2c7c29f796287"
    },
    {
     "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part1",
     "size": 47185920,
-    "sha1": "cb6cdbe933f83d4e1f5536c2202e6e836d15d6c3"
+    "sha1": "670a1f7e86026866aee8a2b8e4467641e76c260b"
    },
    {
     "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part2",
-    "size": 45657310,
-    "sha1": "2124ee61998046e889b8e57587172cdd18c579e6"
+    "size": 45659837,
+    "sha1": "8b2f6da1720e4becc784ce1e96652fe59443cbb8"
    }
   ]
  },
  {
   "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.pak",
-  "size": 54896751,
-  "sha1": "5755bed0d4726d4cc8972838850f1c9a8111a789",
+  "size": 54896814,
+  "sha1": "5fabeebaea635d3f87a141df9e5ed3f90beac5ff",
   "br": 0,
   "parts": [
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.pak.part0",
     "size": 47185920,
-    "sha1": "3390a6125e1c3807631f1822efe310ffb5128423"
+    "sha1": "96084f4a25889e866c491ddba29c9e2388b4a643"
    },
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.pak.part1",
-    "size": 7710831,
-    "sha1": "6d18d8c1cad1c94599b20594247cfcf29b8e2e7e"
+    "size": 7710894,
+    "sha1": "44c4db3062a1028ec3641b2f8444c46582a2484b"
    }
   ]
  },
  {
   "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas",
-  "size": 217838160,
-  "sha1": "949108d1233c5e31be83f305f16f4f45f15e7e8b",
+  "size": 217844752,
+  "sha1": "a70c96c187373ee2f8389a7b1f77403ca3b0edd7",
   "br": 0,
   "parts": [
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part0",
     "size": 47185920,
-    "sha1": "8916cd250bea886c9808c8d4069d7706e413b4a4"
+    "sha1": "e5777c4fe2518aa4ff1594b647abf30e5e328d73"
    },
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part1",
     "size": 47185920,
-    "sha1": "86a9626941e1de18bc225b33e69fb01bebac5a86"
+    "sha1": "281585566557c55a381b36172f18332cf6d9f1ef"
    },
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part2",
     "size": 47185920,
-    "sha1": "bc9383da7be9228fa1340a432c431a96320c05ad"
+    "sha1": "591a1e9950d8fd4cf00e07f51aae4ea1a181eed2"
    },
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part3",
     "size": 47185920,
-    "sha1": "4cc93cb38e14e8c8c0bb1f16356a38f3abb301eb"
+    "sha1": "6cf45705abad0f0ecb71ff78a347f24fc28cb9fc"
    },
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part4",
-    "size": 29094480,
-    "sha1": "aea97cf29633684dd57590127b77272dee89c3ec"
+    "size": 29101072,
+    "sha1": "df19de37f4cecc7824bbb4ef445e4edef53e7f6b"
    }
   ]
  },
  {
   "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.utoc",
-  "size": 168700,
-  "sha1": "ae48f110b6b6d6fd543ff056c684959f88b925a7",
+  "size": 168856,
+  "sha1": "791c0284ef6143fb562ec81c3639a579db5d9df1",
   "br": 0
  },
  {
@@ -126,8 +126,8 @@
  },
  {
   "url": "StreamFleet/Content/ShaderArchive-StreamFleet-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
-  "size": 1932065,
-  "sha1": "029d7bbc9d07dc7b29ce6f1d50461ec4dc78ebeb",
+  "size": 1938185,
+  "sha1": "cc20c527b96b465ea965b7f4dd16541648bf43b0",
   "br": 0,
   "tier": "deferred"
  },
@@ -140,8 +140,8 @@
  },
  {
   "url": "StreamFleet/Content/ShaderTypeInfo-StreamFleet-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
-  "size": 8092,
-  "sha1": "f0da6b40ce3854b6a62fe7ed6dc009d04d8b7247",
+  "size": 8116,
+  "sha1": "0a8634be2b3439eb68a2599d887f93ee61ba14c8",
   "br": 0,
   "tier": "deferred"
  }
