@@ -20,62 +20,62 @@
  },
  {
   "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.js",
-  "size": 284241,
-  "sha1": "66e5b18641935be332d88342a644ccb925b46028",
+  "size": 284242,
+  "sha1": "a1be3b93ecf8749d49d1b73748591ff434d671ca",
   "br": 0
  },
  {
   "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm",
-  "size": 140117253,
-  "sha1": "33cf51f23b8cd90f031292fa7d0714cc825a31f6",
+  "size": 140141663,
+  "sha1": "5e0055385fee346b48da38379fc3a50c51ea4e35",
   "br": 0,
-  "code": "42785a264a5cb0eafa018f6b1dcc3b04ddf0aeae",
+  "code": "93f02b7e316ab9d008326089d8c112ae0d4b1f50",
   "parts": [
    {
     "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part0",
     "size": 47185920,
-    "sha1": "c909852d5de3a3350338e48ae3fc441e387d2e2f"
+    "sha1": "33ecca50d1d5bb2eca4081687c6cc62e2641a2b2"
    },
    {
     "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part1",
     "size": 47185920,
-    "sha1": "b027cc691eabba01f12e472030fba18096faa309"
+    "sha1": "30a7aff1500056b1d592f1455626739e72113130"
    },
    {
     "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part2",
-    "size": 45745413,
-    "sha1": "1820b9c19ebd7822d499455afa4896f57031d32f"
+    "size": 45769823,
+    "sha1": "231302fc7a55af4de992679faa32682019274299"
    }
   ]
  },
  {
   "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.pak",
-  "size": 54896814,
-  "sha1": "5fabeebaea635d3f87a141df9e5ed3f90beac5ff",
+  "size": 54896781,
+  "sha1": "fd4eadf72e82495415fba082c0156e7c65268ccf",
   "br": 0,
   "parts": [
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.pak.part0",
     "size": 47185920,
-    "sha1": "96084f4a25889e866c491ddba29c9e2388b4a643"
+    "sha1": "6d95099ac0e0c8329e89cf29dea3334236f63ac3"
    },
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.pak.part1",
-    "size": 7710894,
-    "sha1": "44c4db3062a1028ec3641b2f8444c46582a2484b"
+    "size": 7710861,
+    "sha1": "f3834968b0894bdb7d71d830e5e8f13a3325c2bb"
    }
   ]
  },
  {
   "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas",
-  "size": 217844752,
-  "sha1": "a70c96c187373ee2f8389a7b1f77403ca3b0edd7",
+  "size": 217850512,
+  "sha1": "b1d4dea4a826115f294ef257e7ef77057c5be1dd",
   "br": 0,
   "parts": [
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part0",
     "size": 47185920,
-    "sha1": "e5777c4fe2518aa4ff1594b647abf30e5e328d73"
+    "sha1": "72a8721a99647031058db8039b7bc8bc10043969"
    },
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part1",
@@ -90,19 +90,19 @@
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part3",
     "size": 47185920,
-    "sha1": "6cf45705abad0f0ecb71ff78a347f24fc28cb9fc"
+    "sha1": "5c687105cc80821c3028f932d538f0a50fb160db"
    },
    {
     "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.ucas.part4",
-    "size": 29101072,
-    "sha1": "df19de37f4cecc7824bbb4ef445e4edef53e7f6b"
+    "size": 29106832,
+    "sha1": "0250114211e1ad0604d45a5ded8b594fb9215ef2"
    }
   ]
  },
  {
   "url": "StreamFleet/Content/Paks/StreamFleet-Wasm.utoc",
-  "size": 168856,
-  "sha1": "791c0284ef6143fb562ec81c3639a579db5d9df1",
+  "size": 168857,
+  "sha1": "69f098c7193b8bdd3742900b9fd8c57fd24d4ca2",
   "br": 0
  },
  {
@@ -126,8 +126,8 @@
  },
  {
   "url": "StreamFleet/Content/ShaderArchive-StreamFleet-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
-  "size": 1938185,
-  "sha1": "cc20c527b96b465ea965b7f4dd16541648bf43b0",
+  "size": 1940859,
+  "sha1": "b5a3998474fd4912ccff980cf5f0d830914f6d15",
   "br": 0,
   "tier": "deferred"
  },
@@ -141,7 +141,7 @@
  {
   "url": "StreamFleet/Content/ShaderTypeInfo-StreamFleet-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
   "size": 8116,
-  "sha1": "0a8634be2b3439eb68a2599d887f93ee61ba14c8",
+  "sha1": "61ccb4cb7b824bbe8348f2bff390f92b1c192131",
   "br": 0,
   "tier": "deferred"
  }
