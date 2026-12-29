@@ -20,31 +20,31 @@
  },
  {
   "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.js",
-  "size": 284242,
-  "sha1": "a1be3b93ecf8749d49d1b73748591ff434d671ca",
+  "size": 284241,
+  "sha1": "d53ab7cd2e5707499b295202fd345ff083074a6d",
   "br": 0
  },
  {
   "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm",
-  "size": 140141663,
-  "sha1": "5e0055385fee346b48da38379fc3a50c51ea4e35",
+  "size": 140150742,
+  "sha1": "a9f3f431297a7a9036f02cf108227ecea4aaa32e",
   "br": 0,
-  "code": "93f02b7e316ab9d008326089d8c112ae0d4b1f50",
+  "code": "a6cb82d32481fafea22a23b2c6f48f77b1633a42",
   "parts": [
    {
     "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part0",
     "size": 47185920,
-    "sha1": "33ecca50d1d5bb2eca4081687c6cc62e2641a2b2"
+    "sha1": "df58286e9c0c0b2699d1d17aa490cd676c17ec69"
    },
    {
     "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part1",
     "size": 47185920,
-    "sha1": "30a7aff1500056b1d592f1455626739e72113130"
+    "sha1": "8d83f2e328457efa79b4359f79c76a6890605d1b"
    },
    {
     "url": "StreamFleet/Binaries/Wasm/StreamFleet-Wasm-Shipping.wasm.part2",
-    "size": 45769823,
-    "sha1": "231302fc7a55af4de992679faa32682019274299"
+    "size": 45778902,
+    "sha1": "cba829d5df802e46056891d223bfc30d71a547cc"
    }
   ]
  },
